@@ -1,6 +1,6 @@
 bits 32
 global _start
-extern start_os
+extern kernel_early
 extern main
 
 section .text
@@ -12,7 +12,7 @@ section .text
 _start:
 	cli
 	mov esp, stack
-	call start_os
+	call kernel_early
 	; do other stuff
 	call main
 	hlt
@@ -20,7 +20,3 @@ _start:
 section .bss
 resb 8192
 stack:
-
-
-
-
