@@ -1,0 +1,75 @@
+# handbook systeem kernel build # BASIC # 
+# C++ 99:99:8000 : een wiskunige werk klok .
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+RET : TEXT.BBS Bord reiver : Bite send resfer TX:RX 
+[ opson box  [ ok ]
+times ( #-$$ ) asc 1 en 2 asc  ( #$-$) 
+512kbs - input en output  i/o 5/2 = 1.5 
+5.1= 4/4 = 2 ( wordtel = 3.14 ) . 
+###########################################
+times ($-$$ ) - 512 - 512 = 1024 kbs 
+
+static char* const VGA_MEMORY = (char*)0xb8000;
+80 lters van a tot f en 0 tot 9 
+en de 2 laste bits zijn de kleuren index . 
+
+[ Book ] ASC assbeler Systten confurasie amercaanse stanaardt . system bouw .
+(Boot Sequence
+-------------------------------------------------------------------------------
+SI : [ 0 ][xcx]  0  BBS :00000000
+SI leter  [ a ]  1  BBS :00000001
+SI leter  [ b ]  2  BBS :00000010
+SI leter  [ c ]  3  BBS :00000011
+SI leter  [ d ]  4  BBS :00000101
+SI leter  [ e ]  5  BBS :00000111
+SI leter  [ f ]  6  BBS :00001001
+SI leter  [ g ]  7  BBS :00001010
+SI leter  [ h ]  8  BBS :00001100
+SI leter  [ i ]  9  BBS :00001110
+SI leter  [ j ]  10 BBS :00010000
+SI leter  [ k ]  11 BBS :
+SI leter  [ l ]  12
+SI leter  [ n ]  13
+SI leter  [ o ]  14
+SI leter  [ p ]  15
+SI Leter  [ q ]  16
+SI leter  [ r ]  17
+SI leter  [ s ]  18
+SI leter  [ t ]  19
+SI leter  [ u ]  20
+SI leter  [ v ]  21
+SI leter  [ w ]  22
+SI leter  [ x ]  23
+SI leter  [ y ]  24
+SI leter  [ z ]  25
+SI leter  [ A ]  26
+SI leter  [ B ]  27
+SI leter  [ C ]  28
+SI leter  [ D ]  29
+SI leter  [ E ]  30
+SI leter  [ F ]  31
+SI leter  [ G ]  31
+SI leter  [ H ]  32
+SI leter  [ I ]  33
+SI leter  [ J ]  34
+SI leter  [ K ]  35
+SI leter  [ L ]  36
+SI leter  [ N ]  37
+SI leter  [ O ]  38
+SI leter  [ P ]  40
+SI Leter  [ Q ]  41
+SI leter  [ R ]  42
+SI leter  [ S ]  43
+SI leter  [ T ]  44
+SI leter  [ U ]  45
+SI leter  [ V ]  46
+SI leter  [ W ]  47
+SI leter  [ X ]  48
+SI leter  [ Y ]  49
+SI leter  [ Z ]  50
+
+
+
+
+
+
