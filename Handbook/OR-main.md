@@ -14,9 +14,11 @@ static char* const VGA_MEMORY = (char*)0xb8000;
 en de 2 laste bits zijn de kleuren index . 
 
 [ Book ] ASC assbeler Systten confurasie amercaanse stanaardt . system bouw .
-(Boot Sequence
+B (Boot Sequence) SERIAL : SNew info  
 -------------------------------------------------------------------------------
-SI : [ 0 ][xcx]  0  BBS :00000000
+CM leter  i / o  i*  bytes  firewall CAP 
+-------------------------------------------------------------------------------
+SI[ 0 ]   [xcx]  0  BBS :00000000 
 SI leter  [ a ]  1  BBS :00000001
 SI leter  [ b ]  2  BBS :00000010
 SI leter  [ c ]  3  BBS :00000011
@@ -27,23 +29,23 @@ SI leter  [ g ]  7  BBS :00001010
 SI leter  [ h ]  8  BBS :00001100
 SI leter  [ i ]  9  BBS :00001110
 SI leter  [ j ]  10 BBS :00010000
-SI leter  [ k ]  11 BBS :
-SI leter  [ l ]  12
-SI leter  [ n ]  13
-SI leter  [ o ]  14
-SI leter  [ p ]  15
-SI Leter  [ q ]  16
-SI leter  [ r ]  17
-SI leter  [ s ]  18
-SI leter  [ t ]  19
-SI leter  [ u ]  20
-SI leter  [ v ]  21
-SI leter  [ w ]  22
-SI leter  [ x ]  23
-SI leter  [ y ]  24
-SI leter  [ z ]  25
-SI leter  [ A ]  26
-SI leter  [ B ]  27
+SI leter  [ k ]  11 BBS :00010001
+SI leter  [ l ]  12 BBS :00010010
+SI leter  [ n ]  13 BBS :00011000
+SI leter  [ o ]  14 BBS :00011100
+SI leter  [ p ]  15 BBS :00011101
+SI Leter  [ q ]  16 BBS :00011110
+SI leter  [ r ]  17 BBS :00011111
+SI leter  [ s ]  18 BBS :00100000
+SI leter  [ t ]  19 BBS :00100001
+SI leter  [ u ]  20 BBS :00100010
+SI leter  [ v ]  21 BBS :00100011
+SI leter  [ w ]  22 BBS :01000101
+SI leter  [ x ]  23 BBS :01000111
+SI leter  [ y ]  24 BBS :01001000
+SI leter  [ z ]  25 BBS :01010000
+SI leter  [ A ]  26 BBS :01110000
+SI leter  [ B ]  27 BBS 
 SI leter  [ C ]  28
 SI leter  [ D ]  29
 SI leter  [ E ]  30

@@ -1,4 +1,3 @@
- static char* const VGA_MEMORY = (char*)0xb80000;
 
 
 void configer_vga_4()
@@ -6,6 +5,15 @@ void configer_vga_4()
 
 
 
+
+
+}
+
+void start_4bits_screen()
+{
+
+ 
+ 
 
 
 }

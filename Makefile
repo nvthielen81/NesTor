@@ -2,6 +2,7 @@ CC=gcc
 TARGET=myos
 C_FILES=./libb/string.c \
 	./libb/io.c \
+	./syss/bootup.c \
 	./kernel.c
 OBJS=$(C_FILES:.c=.o)
 
