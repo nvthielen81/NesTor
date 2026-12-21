@@ -3,6 +3,7 @@ TARGET=myos
 C_FILES=./libb/string.c \
 	./libb/io.c \
 	./syss/bootup.c \
+	./libb/scankey.c \
 	./kernel.c
 OBJS=$(C_FILES:.c=.o)
 

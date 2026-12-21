@@ -7,7 +7,7 @@
 void kernel_early()
 {
    system_memo("all");
-   
+
 
    
 

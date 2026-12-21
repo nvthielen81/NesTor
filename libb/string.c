@@ -1,4 +1,6 @@
 #include "vga_4.h"
+#include "scankey.h"
+
 
 void printf(char *text)
 {
@@ -16,13 +18,7 @@ void printf(char *text)
     }
 
 
-    
-
-
-}
-void scanstring(char *text)
-{
-
+    scan_key(text);
 
 
 }

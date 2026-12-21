@@ -13,7 +13,18 @@ void system_version()
 
 void system_memo(char *text)
 {
-   printf(text_hallo_kernel);
+    
+    printf("21-12-2026 08:31 CPUID [ intel :i9-9300k ] 00000-00000-00000-00000-00000\n");
+//   printf(text_hallo_kernel);
+
+}
+
+
+
+void asm_read_cpu_id()
+{
+
+
 
 
 
