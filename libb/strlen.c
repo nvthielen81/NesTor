@@ -1,0 +1,6 @@
+void strlen(char *text)
+{
+
+
+
+}

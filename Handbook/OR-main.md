@@ -18,7 +18,7 @@ B (Boot Sequence) SERIAL : SNew info
 -------------------------------------------------------------------------------
 CM leter  i / o  i*  bytes  firewall CAP CDC codac damp ./data ./text ./bbs 
 -------------------------------------------------------------------------------
-SI[ 0 ]   [xcx]  0  BBS :00000000  HEX :HCWD  : clulating Words and dowing my acoupasion  
+SI[ 0 ]   [xcx]  0  BBS :00000000  HEX :HCWD  : clulating Words and puting dowing my acoupasion words .   
 SI leter  [ a ]  1  BBS :00000001
 SI leter  [ b ]  2  BBS :00000010
 SI leter  [ c ]  3  BBS :00000011
